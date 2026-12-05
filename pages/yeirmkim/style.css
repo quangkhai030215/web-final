@@ -1,0 +1,64 @@
+/* style.css : 이 플러스원 페이지만의 모양(../../common.css 다음에 읽혀 덮어씀). */
+.toolbar {
+  margin-bottom: 16px;
+}
+
+.toolbar input {
+  width: 100%;
+  max-width: 400px;
+  padding: 8px 12px;
+  box-sizing: border-box;
+}
+
+.result {
+  padding: 16px;
+  border: 1px dashed var(--line);
+  border-radius: 10px;
+  background: var(--surface);
+}
+
+.tour-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.tour-card {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.tour-img,
+.tour-fallback {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  display: block;
+}
+
+.tour-fallback {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #eee;
+  font-size: 2rem;
+  font-weight: bold;
+  color: #666;
+}
+
+.tour-info {
+  padding: 12px;
+}
+
+.tour-info h2 {
+  margin: 0 0 6px;
+  font-size: 1rem;
+}
+
+.tour-info p {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #555;
+}
