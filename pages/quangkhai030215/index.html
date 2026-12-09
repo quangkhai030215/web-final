@@ -1,23 +1,37 @@
-
 <!DOCTYPE html>
 <html lang="ko">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>페이지 이름</title>
+
+  <title>플러스원 :: 대전 날씨와 달리기 추천</title>
+
   <link rel="stylesheet" href="../../common.css">
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
   <header id="site-header"></header>
 
   <main>
-    <h1>페이지 이름</h1>
-    <section id="result" class="result"></section>
+    <section class="intro">
+      <p class="eyebrow">WEATHER & RUNNING</p>
+      <h1>오늘 달려도 될까?</h1>
+      <p class="description">
+        대전의 날씨를 확인하고 오늘의 달리기 운동을 추천해 드립니다.
+      </p>
+    </section>
+
+    <section class="result-section">
+      <h2>대전 오늘의 날씨</h2>
+      <section id="result" class="result" aria-live="polite">
+        <p>날씨 정보를 불러오는 중입니다.</p>
+      </section>
+    </section>
   </main>
 
   <footer id="site-footer">
-    <p>자료 출처: API 이름(제공기관)</p>
+    <p>자료 출처: 기상청 단기예보 조회서비스</p>
   </footer>
 
   <script src="../../config.js"></script>
