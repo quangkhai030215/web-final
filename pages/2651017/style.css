@@ -1,0 +1,201 @@
+/* style.css : 내 플러스원(pages/2651017/) 전용 스타일 */
+
+.back {
+  margin: 16px 0 0;
+}
+
+.ost-search {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.ost-search input {
+  flex: 1 1 200px;
+  min-width: 0;
+  padding: 8px 10px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--text);
+  font-size: 0.95rem;
+}
+
+.ost-search button {
+  padding: 8px 14px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--text);
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.ost-list {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.sample-demo-note {
+  margin: 0 0 10px;
+  padding: 10px 12px;
+  border-left: 4px solid var(--accent);
+  border-radius: 6px;
+  background: var(--surface);
+  color: var(--muted);
+}
+
+.ost-item {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface);
+}
+
+.ost-cover {
+  flex: 0 0 72px;
+  width: 72px;
+  height: 72px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.ost-cover-empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #c9ced8;
+  color: #ffffff;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.ost-info {
+  flex: 1 1 220px;
+  min-width: 0;
+}
+
+.ost-info h2 {
+  margin: 0 0 4px;
+  font-size: 1rem;
+  line-height: 1.35;
+}
+
+.ost-meta {
+  margin: 0 0 8px;
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+.ost-audio audio {
+  width: 100%;
+  max-width: 360px;
+  height: 36px;
+}
+
+.no-preview {
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.plusone-search {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.plusone-search input {
+  flex: 1 1 220px;
+  min-width: 0;
+  padding: 8px 10px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--text);
+  font-size: 0.95rem;
+}
+
+.plusone-search button,
+.plusone-example {
+  padding: 8px 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--text);
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.plusone-search button:hover,
+.plusone-example:hover {
+  border-color: var(--accent);
+}
+
+.plusone-examples {
+  margin: 0 0 16px;
+}
+
+.plusone-examples > p {
+  margin: 0 0 8px;
+  color: var(--text);
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.plusone-examples > p span {
+  color: var(--muted);
+  font-size: 0.8rem;
+  font-weight: 400;
+}
+
+.plusone-example-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.plusone-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+}
+
+.plusone-card {
+  padding: 14px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface);
+}
+
+.plusone-card img {
+  width: 100%;
+  max-height: 180px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  object-fit: cover;
+}
+
+.plusone-genre {
+  color: var(--accent);
+  font-size: 0.82rem;
+}
+
+.plusone-card h3 {
+  margin: 6px 0;
+  font-size: 1rem;
+}
+
+.plusone-card p {
+  margin: 4px 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}

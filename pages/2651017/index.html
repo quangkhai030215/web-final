@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>영화 OST·테마곡 찾기 & 문화예술공연</title>
+  <link rel="stylesheet" href="../../common.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header id="site-header"></header>
+
+  <main>
+    <p class="back"><a href="../../index.html">← 보드로 돌아가기</a></p>
+    <h1>영화 OST·테마곡 찾기</h1>
+
+    <div class="ost-search">
+      <input id="ost-search-input" type="search" placeholder="영화 제목이나 OST를 영문으로 입력 후 Enter" aria-label="OST 검색">
+      <button id="ost-search-btn" type="button">검색</button>
+    </div>
+
+    <ul id="ost-list" class="ost-list"></ul>
+
+    <section class="plusone-section" aria-label="문화예술공연 정보">
+      <h2>문화예술공연 정보 (플러스원)</h2>
+      <div class="plusone-search">
+        <input id="plusone-search-input" type="search" placeholder="공연·작품명 2자 이상 입력 후 Enter" aria-label="문화예술공연 검색">
+        <button id="plusone-search-btn" type="button">검색</button>
+      </div>
+      <div class="plusone-examples" aria-label="작품명 검색 예시">
+        <p>작품명 검색 예시 <span>(실제 공연 일정이 아닌 검색어 예시입니다)</span></p>
+        <div class="plusone-example-list">
+          <button class="plusone-example" type="button" data-query="레 미제라블">뮤지컬 · 레 미제라블</button>
+          <button class="plusone-example" type="button" data-query="캣츠">뮤지컬 · 캣츠</button>
+          <button class="plusone-example" type="button" data-query="비발디 사계">클래식 · 비발디 사계</button>
+          <button class="plusone-example" type="button" data-query="모네 전시">전시 · 모네</button>
+        </div>
+      </div>
+      <div id="plusone-list" class="plusone-list"></div>
+      <p id="plusone-source" class="plusone-source">
+        데이터 출처: 문화체육관광부 · 문화공공데이터광장 (문화예술공연(통합))
+      </p>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="../../config.js"></script>
+  <script src="keys.js"></script>
+  <script src="../../common.js"></script>
+  <script src="app.js"></script>
+</body>
+
+</html>
