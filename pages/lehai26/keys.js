@@ -1,0 +1,3 @@
+const KEYS = {
+  DATA_GO_KR_KEY: "8708cfde044119037e409fdca83bcae139df242cb1f2c460d9a6cd4280ea6265",
+};
