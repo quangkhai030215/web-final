@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>맛집 찾기</title>
+  <link rel="stylesheet" href="../../common.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- 공용 헤더: common.js가 채웁니다 -->
+  <header id="site-header"></header>
+
+  <main>
+    <h1>맛집 찾기</h1>
+    <p class="lead">가게 이름이나 메뉴 이름으로 전국 음식점을 검색하고, 평점과 리뷰를 남겨 보세요.</p>
+
+    <!-- 입력: 검색 -->
+    <form id="searchForm" class="search-box" autocomplete="off">
+      <input id="q" type="search" placeholder="예: 국밥, 칼국수, 갈비..." aria-label="검색어">
+      <button type="submit">검색</button>
+    </form>
+    <div id="popularTags" class="tags"></div>
+
+    <!-- 입력: 필터 / 정렬 -->
+    <section class="filters">
+      <label>지역
+  
+        <select id="regionFilter">
+          <option value="">전체</option>
+          <option value="1">서울</option>
+          <option value="2">인천</option>
+          <option value="3">대전</option>
+          <option value="4">대구</option>
+          <option value="5">광주</option>
+          <option value="6">부산</option>
+          <option value="8">세종</option>
+          <option value="34">충남</option>
+        
+         
+          
+        
+          
+        </select>
+      </label>
+      <label>최소 평점 <span id="ratingValue">0.0</span>
+        <input id="ratingFilter" type="range" min="0" max="5" step="0.5" value="0">
+      </label>
+      <label>정렬
+        <select id="sortSelect">
+          <option value="default">기본 순</option>
+          <option value="rating">평점 높은 순</option>
+          <option value="reviews">리뷰 많은 순</option>
+          <option value="name">이름 순</option>
+        </select>
+      </label>
+      <button id="resetBtn" class="btn-ghost" type="button">필터 초기화</button>
+    </section>
+
+   
+    <section id="result" class="result"></section>
+  </main>
+
+  <!-- 상세 + 리뷰 모달 -->
+  <div id="modal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-content">
+      <button id="closeModal" class="close" type="button" aria-label="닫기">&times;</button>
+      <div id="modalBody"></div>
+
+      <h3>리뷰 작성</h3>
+      <form id="reviewForm" class="review-form">
+        <input id="reviewName" type="text" placeholder="닉네임" maxlength="20" required>
+        <div class="star-input" id="starInput">
+          <span data-v="1">★</span><span data-v="2">★</span><span data-v="3">★</span><span data-v="4">★</span><span data-v="5">★</span>
+        </div>
+        <textarea id="reviewText" rows="3" placeholder="음식 맛, 서비스, 분위기는 어땠나요?" maxlength="300" required></textarea>
+        <button type="submit">리뷰 등록</button>
+        <p id="formMsg" class="form-msg"></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- 공용 푸터 -->
+  <footer id="site-footer">
+    <p>자료 출처: 한국관광공사_국문 관광정보 서비스_GW (한국관광공사)</p>
+  </footer>
+
+  <!-- 공용 파일은 맨 위 폴더의 것을 ../../로 부릅니다. 키는 내 폴더의 keys.js -->
+  <script src="../../config.js"></script>
+  <script src="keys.js"></script>
+  <script src="../../common.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
